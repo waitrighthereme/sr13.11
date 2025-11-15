@@ -1,0 +1,106 @@
+.menu {
+    background-color: rgb(177, 177, 238);
+    height: 40px;
+    text-align: center;
+}
+img {
+    height: 20px;
+}
+.link {
+    text-align: center;
+    font-size: 27px;
+    font-family: fantasy;
+    color: indigo;
+}
+.main {
+    background-color: darkorchid;
+    height: 1370px;
+}
+.info {
+    font-size: 20px;
+    font-family: monospace;
+    color: rgb(20, 8, 30);
+}
+.catalog {
+    background-color: rgb(202, 187, 216);
+    height: 500px;
+}
+.photo1 {
+    height: 300px;
+}
+.ph1 {
+    text-align: center;
+}
+.p1 {
+    text-align: center;
+    font-size: 20px;
+    font-family: cursive;
+    color: rgb(55, 3, 38);
+    font-weight: 400;
+}
+.p2 {
+    text-align: center;
+    font-size: 18;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: rgb(55, green3, blu38e);
+    font-weight: 200;
+}
+.button {
+    text-align: center;
+    color: rgb(31, 4, 4);
+    font-size: 20px;
+    font-weight: 300;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    height: 50px;
+    border: 2px solid #210303;
+    border-radius: 5px;
+}
+.but1 {
+    text-align: center;
+}
+.sale {
+    background-color: aquamarine;
+
+}
+.ph2 {
+    text-align: center;
+}
+.photo2 {
+    height: 300px;
+}
+.p2 {
+    text-align: center;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.p3 {
+    text-decoration: line-through;
+    text-align: center;
+    font-size: 18px;
+    color: #210303;
+    font-family: fantasy;
+}
+.p4 {
+    text-align: center;
+    font-size: 18px;
+    color: rgb(141, 17, 17);
+    font-family: fantasy;
+}
+.button2 {
+    text-align: center;
+
+}
+.contact {
+    background-color: burlywood;
+    text-align: center;
+    font-size: 17px;
+    color: darkslategray;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.p5 {
+    font-weight: 300;
+    }
+.table {
+    text-align: center;
+}
